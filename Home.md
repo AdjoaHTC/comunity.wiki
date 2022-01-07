@@ -4,7 +4,7 @@ Welcome to the community wiki!
 - HTC Education 
 - HTC Talk
 
-#Countries
+# Countries
 - Ghana
 - Colombia
 
